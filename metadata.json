@@ -1,0 +1,6 @@
+{
+  "name": "Malezu Nkwavi Pharmacy Management System",
+  "description": "Production offline-first pharmacy inventory, FEFO batch tracking, POS, credit, expenses, audit logging and remote owner monitoring for Malezu Nkwavi Pharmacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
